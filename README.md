@@ -11,6 +11,7 @@ Project	What it does
 Proton MCP	MCP server that connects Claude to Proton Mail through Proton Bridge. Search, read and draft mails with attachments. Sending only after explicit confirmation.
 Centauri Remote	Remote control for my Elegoo Centauri Carbon 3D printer, running on my home server.
 ChatGPyT	My first experiments with AI in Python.
+
 🧰 Tech I use
 Security: Kali, Parrot OS, Metasploit, HackTheBox Academy
 Systems: Linux, Windows, Docker, Tailscale, n8n
