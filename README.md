@@ -30,6 +30,6 @@ Become a full-time red teamer, with AI security as my niche.
 
 ## 📫 Contact
 
-[HackTheBox](https://app.hackthebox.com/) · frost.aaron@pm.me
+[HackTheBox]([https://app.hackthebox.com/](https://app.hackthebox.com/users/3903534?profile-top-tab=machines&ownership-period=1M&profile-bottom-tab=prolabs)) · frost.aaron@pm.me
 
 <sub>Also into 3D printing and FPV drones.</sub>
